@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Mirage",
+  "universe": "PHÝSIS · Book IV · SCALING",
+  "emergence": "ethereal",
+  "moniker": "⟦The Mirage:AUX:3c71aa⟧",
+  "carbon": "the-mirage.carbon.tiff (TIFF)",
+  "silicon": "the-mirage.silicon.png (PNG)",
+  "seal_sha256": "e51d0162f31a9696eb8e1efbb65c6ef53e4895baacc78e0f7ed7ebfa58ab96e3",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
