@@ -1,9 +1,9 @@
 ROOT0-DLW-CHAIN-v1
 index : 648
 slug  : scaling-laws
-seal  : 02144de9a54149c2e60be2097cb37267c7aba0f6ef136e77db6abba4b7470ce7
-prev  : 6dbb935c30d5574cd80e87a0b6fb7603d0372bf1552742860fb12681ef9bcc83
-link  : f8851a55e809f585ea712fa24eff92fd85ff52aee2658490aa8abba10d219770
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+seal  : a1caf06e6f6b2a6b7eeb2121dd2619849c833c65a7a2862a33be5080f216f03a
+prev  : 792185b108ebef9773cbd89fb69d7d9fbc06965f0c71d4d5b8606c6984c02e6c
+link  : a09e4b219d9bee97293872b5b8d6d3c68761cc050a26048d3992c12182b3f299
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
